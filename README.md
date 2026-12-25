@@ -21,7 +21,7 @@ The primary objective of this project is to apply unsupervised learning techniqu
 
 - **Unsupervised Anomaly Detection:** Identifying rare data points, observations, or behaviors that differ significantly from the expectation of normal points without prior ground-truth labels.
 - **Isolation-Based Outlier Detection (Isolation Forest):** Isolating anomalies by randomly partitioning feature space; anomalies require fewer recursive splits to isolate due to their low density and extreme values.
-- **Density-Based Clustering & Noise Detection (DBSCAN):** Grouping points based on local density (defined by parameters $\epsilon$ and $\text{Min\_Samples}$). Points located in low-density regions that cannot be reach-connected to a core point are classified as noise (`Label -1`).
+- **Density-Based Clustering & Noise Detection (DBSCAN):** Grouping points based on local density (defined by parameters epsilon and Min_Samples. Points located in low-density regions that cannot be reach-connected to a core point are classified as noise (`Label -1`).
 - **Feature Scaling & Distance Metrics:** Standardizing continuous rating distributions (using Z-score standardization via `StandardScaler`) to prevent distance-calculated algorithms (DBSCAN) from favoring dominant feature magnitudes.
 - **Dimensionality Reduction & Projection:** Employing Principal Component Analysis (PCA) or t-SNE to map multi-dimensional rating vectors (`avg_museum_rating`, `avg_park_rating`, etc.) into 2D/3D space for outlier boundary visualization.
 - **Cross-Model Comparative Evaluation:** Benchmarking tree-partitioning anomaly sets against density-noise anomaly sets to measure overlap, precision, and boundary consistency.
